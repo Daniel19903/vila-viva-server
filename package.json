@@ -1,0 +1,16 @@
+{
+  "name": "viva-vila-server",
+  "version": "1.0.0",
+  "description": "Servidor da VILA VIVA: banco comunitário, lojas e economia (simulação educativa)",
+  "type": "module",
+  "main": "src/servidor.js",
+  "scripts": {
+    "start": "node src/servidor.js",
+    "dev": "node --watch src/servidor.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "cors": "2.8.6",
+    "express": "5.3.0"
+  }
+}

@@ -1,0 +1,11 @@
+node_modules
+dados
+backup-v3
+*.bak
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+banco.antigo.js
+banco.novo.js
+gerar-banco-v3.mjs
+teste-migracao.mjs
